@@ -4,5 +4,5 @@ The content shown below shows the flow in how the application reacts based on th
  
 Low Level Design
 Class diagram
- 
+ ![git-medium](https://github.com/Jen-Hobbs/HoloLensTourSystem/blob/master/Images/Class%20Diagram.png?raw=true)
 Above shows the initial class diagram for this project. This was created through the initial design phase and some classes may differ from current version.
